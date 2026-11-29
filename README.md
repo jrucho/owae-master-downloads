@@ -2,13 +2,15 @@
 
 OWAE Master is a native macOS audio mastering app. This repository contains download links and release packages only; it does not contain the application or plug-in source code.
 
-## Download v1.3.0
+## Download v1.4.0
 
 **Apple Silicon · macOS 14 or later**
 
-- [OWAE Master for macOS](https://github.com/jrucho/owae-master-downloads/releases/download/v1.3.0/OWAE-Master.zip) — standalone app with automatic mastering, song tabs, presets, batch WAV export, and recording cuts.
-- [OWAE Master VST3](https://github.com/jrucho/owae-master-downloads/releases/download/v1.3.0/OWAE-Master-VST3.zip) — real-time edition for a compatible VST3 host.
-- [SHA-256 checksums](https://github.com/jrucho/owae-master-downloads/releases/download/v1.3.0/SHA256SUMS.txt) · [Release notes](https://github.com/jrucho/owae-master-downloads/releases/tag/v1.3.0)
+- [OWAE Master for macOS](https://github.com/jrucho/owae-master-downloads/releases/download/v1.4.0/OWAE-Master.zip) — standalone app with automatic mastering, song tabs, presets, batch WAV export, and recording cuts.
+- [OWAE Master VST3](https://github.com/jrucho/owae-master-downloads/releases/download/v1.4.0/OWAE-Master-VST3.zip) — real-time edition for a compatible VST3 host, unchanged in this release.
+- [SHA-256 checksums](https://github.com/jrucho/owae-master-downloads/releases/download/v1.4.0/SHA256SUMS.txt) · [Release notes](https://github.com/jrucho/owae-master-downloads/releases/tag/v1.4.0)
+
+The standalone app can save and reopen full mastering projects, import local M3U/M3U8 playlists in order, and remove saved versions or recent mixes without touching your audio. In **Split Recording**, pinch or use **− / +** to zoom into the source waveform for frame-accurate cuts.
 
 ## Install
 
