@@ -13,7 +13,7 @@ The standalone app masters automatically and offers A/B previews, editable song 
 
 ## Install
 
-**Windows:** Extract the whole ZIP, keep the `Engine` folder beside `OWAE Master.exe`, and open the EXE. No installer or separate .NET or Swift installation is needed. Windows import supports WAV, FLAC, and MP3. The beta is unsigned, so Windows may show a SmartScreen warning.
+**Windows:** The workspace and Split Recording now follow the Mac layout while keeping Windows file dialogs and shortcuts. Extract the whole ZIP, keep the `Engine` folder beside `OWAE Master.exe`, and open the EXE. No installer or separate .NET or Swift installation is needed. Windows import supports WAV, FLAC, and MP3. The beta is unsigned, so Windows may show a SmartScreen warning.
 
 **macOS standalone:** Unzip the download and open `OWAE Master.app`. Drag it to Applications if you want to keep it there.
 
